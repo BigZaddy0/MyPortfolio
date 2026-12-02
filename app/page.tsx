@@ -6,7 +6,7 @@ const projects = [
 {category:"Web & Digital",title:"Verdant World Digital Presence",desc:"Social media management and creative production for a real-estate brand, connecting property content, audience engagement and website traffic.",tags:"Social Media · Content Design · Meta Business Suite"},
 {category:"Web & Digital",title:"Business Websites & Digital Solutions",desc:"Responsive business websites and digital experiences through Zven Service, from requirements and design to deployment and administration.",tags:"WordPress · Responsive Design · Website Administration"}
 ];
-const experience = [
+const experience: [string, string, string, string[]][] = [
 ["2026","IT Support & Warehouse Officer","Integrated Warehousing Service Limited",["Maintained Excel inventory reports, stock summaries and dashboards.","Reconciled receipts, releases, balances and product movements.","Supported computers, printers, network connectivity and workplace software."]],
 ["2025 — 2026","IT Support Specialist","Boffin Engineering & Concrete Solutions",["Troubleshot hardware, software and network issues.","Deployed and configured workstations, printers and peripherals.","Supported LAN infrastructure, user accounts and access controls."]],
 ["2023 — 2025","Social Media Manager","Verdant World Global Limited",["Managed social media presence, content calendars and audience engagement.","Created property graphics, flyers and short-form video content.","Supported campaigns and reviewed platform performance."]],
