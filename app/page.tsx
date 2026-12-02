@@ -83,9 +83,9 @@ const experience = [
 ];
 
 const expertise = [
-  { icon: "01", title: "IT Support & Systems", text: "End-user assistance, hardware and software troubleshooting, workstation setup, printer support and clear issue documentation.", tools: "Windows · Hardware · Troubleshooting" },
+  { icon: "01", title: "IT Support & Systems", text: "End-user assistance, hardware and software troubleshooting, workstation setup, printer support and clear issue documentation.", tools: "Windows · Hardware · Microsoft 365" },
   { icon: "02", title: "Networking & Infrastructure", text: "Basic network diagnostics, LAN connectivity support, router and peripheral setup, and troubleshooting common connection problems.", tools: "LAN/WAN · Routers · Printers" },
-  { icon: "03", title: "Web & Data", text: "WordPress and Elementor site updates, domain and hosting administration, HTML/CSS/JavaScript fundamentals and Excel-based reporting.", tools: "WordPress · HTML/CSS/JS · Excel" },
+  { icon: "03", title: "Web & Data", text: "WordPress and Elementor, website hosting and DNS, Google Workspace and Microsoft 365 email administration, front-end fundamentals and Excel reporting.", tools: "WordPress · Hosting/DNS · Google Workspace" },
   { icon: "04", title: "Digital & Creative", text: "Social page management, content scheduling and visual asset production for business communication and promotion.", tools: "Photoshop · Canva · Meta Business Suite" },
 ];
 
@@ -117,7 +117,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="kicker"><span/> IT SUPPORT <b>·</b> SYSTEMS <b>·</b> DIGITAL</p>
           <h1>Making technology<br/>work <em>better.</em></h1>
-          <p className="hero-intro">I’m <strong>Esan Tolulope Stephen</strong> — an IT Support Specialist and Website &amp; System Administrator helping teams keep technology reliable, solve operational problems and build better digital experiences.</p>
+          <p className="hero-intro">I’m <strong>Esan Tolulope Stephen</strong>, an IT Support Specialist and Website &amp; System Administrator. I support users and workplace technology, maintain business websites and help teams keep everyday digital operations running smoothly.</p>
           <div className="hero-actions"><a className="button button-primary" href="#projects">Explore selected work <span>↗</span></a><a className="text-link" href="mailto:esantunechi97@gmail.com">Get in touch <span>↗</span></a></div>
           <div className="hero-meta"><span><i/> Based in Nigeria</span><span>IT support · Website administration · Digital operations</span></div>
         </div>
