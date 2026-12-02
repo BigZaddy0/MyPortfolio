@@ -9,7 +9,7 @@ const projects = [
     category: "Operations",
     number: "01",
     title: "Warehouse Inventory Reporting",
-    desc: "Excel reporting workflows for stock receipts, releases, balances and product movements, supporting clearer operational visibility.",
+    desc: "A practical reporting workflow for tracking goods received, stock issued, returns and closing balances. The focus is accurate records, traceable movements and a clearer view of warehouse stock.",
     tags: ["Advanced Excel", "Inventory control", "Reconciliation"],
     visual: "inventory",
   },
@@ -17,7 +17,7 @@ const projects = [
     category: "IT & Infrastructure",
     number: "02",
     title: "IT Support & Network Operations",
-    desc: "Workplace support across computers, printers, LAN connectivity, user access and incident documentation.",
+    desc: "Hands-on support for everyday workplace technology: diagnosing device and connectivity issues, configuring computers and printers, and helping users return to work with minimal disruption.",
     tags: ["Windows", "LAN/WAN", "Helpdesk"],
     visual: "network",
   },
@@ -25,7 +25,7 @@ const projects = [
     category: "Web & Digital",
     number: "03",
     title: "Verdant World Digital Presence",
-    desc: "Social media management and creative production for a real-estate brand, connecting property content, audience engagement and website traffic.",
+    desc: "Social media coordination and visual content for a real-estate business. Work included managing brand pages, preparing property-focused graphics and short-form content, and supporting audience engagement.",
     tags: ["Social media", "Content design", "Meta Business Suite"],
     visual: "social",
   },
@@ -33,7 +33,7 @@ const projects = [
     category: "Web & Digital",
     number: "04",
     title: "Business Websites & Digital Solutions",
-    desc: "Responsive business websites and digital experiences through Zven Service, from requirements and design to deployment and administration.",
+    desc: "Website development and administration for business clients, including responsive page layouts, content updates, basic front-end implementation and ongoing site maintenance.",
     tags: ["WordPress", "Responsive design", "Website administration"],
     visual: "web",
   },
@@ -46,8 +46,8 @@ const experience = [
     company: "Integrated Warehousing Service Limited",
     points: [
       "Maintained Excel inventory reports, stock summaries and dashboards.",
-      "Reconciled receipts, releases, balances and product movements.",
-      "Supported computers, printers, network connectivity and workplace software.",
+      "Checked stock movements across receipts, releases, returns and recorded balances.",
+      "Provided day-to-day support for workplace computers, printers, connectivity and business software.",
     ],
   },
   {
@@ -55,9 +55,9 @@ const experience = [
     role: "IT Support Specialist",
     company: "Boffin Engineering & Concrete Solutions",
     points: [
-      "Troubleshot hardware, software and network issues.",
-      "Deployed and configured workstations, printers and peripherals.",
-      "Supported LAN infrastructure, user accounts and access controls.",
+      "Diagnosed and resolved user-reported hardware, software and connectivity problems.",
+      "Set up and configured workstations, printers and related peripherals for staff use.",
+      "Assisted with LAN connectivity, user access and routine IT support tasks.",
     ],
   },
   {
@@ -65,9 +65,9 @@ const experience = [
     role: "Social Media Manager",
     company: "Verdant World Global Limited",
     points: [
-      "Managed social media presence, content calendars and audience engagement.",
-      "Created property graphics, flyers and short-form video content.",
-      "Supported campaigns and reviewed platform performance.",
+      "Managed the company's social media pages, planned content and supported ongoing audience engagement.",
+      "Produced property-focused graphics, promotional flyers and short-form video content.",
+      "Supported digital campaigns and monitored platform activity to inform content planning.",
     ],
   },
   {
@@ -75,48 +75,30 @@ const experience = [
     role: "Website Developer / Administrator",
     company: "Zven Service",
     points: [
-      "Developed and maintained responsive business websites.",
-      "Worked across website administration, interface design and graphic design.",
-      "Managed projects through development, testing, deployment and maintenance.",
+      "Built and maintained responsive websites for business clients.",
+      "Handled website updates and administration alongside page design and supporting graphics.",
+      "Worked through website delivery tasks from initial build and testing to deployment and ongoing maintenance.",
     ],
   },
 ];
 
 const expertise = [
-  { icon: "01", title: "IT Support & Systems", text: "Helpdesk and end-user support, Windows setup, technical documentation and user training.", tools: "Windows · Hardware · Troubleshooting" },
-  { icon: "02", title: "Networking & Infrastructure", text: "LAN/WAN troubleshooting, network diagnostics, router and switch support, and printer deployment.", tools: "LAN/WAN · Routers · Printers" },
-  { icon: "03", title: "Web & Data", text: "WordPress and Elementor, website administration, front-end fundamentals and Excel reporting.", tools: "WordPress · HTML/CSS/JS · Excel" },
-  { icon: "04", title: "Digital & Creative", text: "Social media management, content planning and visual content production for business communication.", tools: "Photoshop · Canva · Meta Business Suite" },
+  { icon: "01", title: "IT Support & Systems", text: "End-user assistance, hardware and software troubleshooting, workstation setup, printer support and clear issue documentation.", tools: "Windows · Hardware · Troubleshooting" },
+  { icon: "02", title: "Networking & Infrastructure", text: "Basic network diagnostics, LAN connectivity support, router and peripheral setup, and troubleshooting common connection problems.", tools: "LAN/WAN · Routers · Printers" },
+  { icon: "03", title: "Web & Data", text: "WordPress and Elementor site updates, domain and hosting administration, HTML/CSS/JavaScript fundamentals and Excel-based reporting.", tools: "WordPress · HTML/CSS/JS · Excel" },
+  { icon: "04", title: "Digital & Creative", text: "Social page management, content scheduling and visual asset production for business communication and promotion.", tools: "Photoshop · Canva · Meta Business Suite" },
 ];
 
+const projectArtwork: Record<string, { src: string; alt: string }> = {
+  inventory: { src: "/projects/inventory-reporting.svg", alt: "Illustrative warehouse stock reporting dashboard" },
+  network: { src: "/projects/it-network-support.svg", alt: "Illustrative workplace network and IT support diagram" },
+  social: { src: "/projects/verdant-social-content.svg", alt: "Illustrative Verdant World real estate social media content design" },
+  web: { src: "/projects/business-websites.svg", alt: "Illustrative responsive business website layout" },
+};
+
 function ProjectVisual({ type }: { type: string }) {
-  if (type === "inventory") return (
-    <div className="visual visual-inventory" aria-label="Illustrative inventory dashboard preview">
-      <div className="visual-top"><span>STOCK OVERVIEW</span><i>•••</i></div>
-      <div className="metric-row"><div><small>ITEMS TRACKED</small><b>Inventory</b><em>Stock records</em></div><div><small>RECONCILIATION</small><b>Receipts ↔ Issues</b><em>Movement review</em></div></div>
-      <div className="chart-bars"><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/></div>
-      <div className="visual-legend"><i/> Receipts <i/> Releases <i/> Balance</div>
-    </div>
-  );
-  if (type === "network") return (
-    <div className="visual visual-network" aria-label="Illustrative office network diagram">
-      <div className="network-node router">ROUTER</div><div className="network-lines"><i/><i/><i/></div>
-      <div className="network-devices"><span>WORKSTATION</span><span>PRINTER</span><span>ACCESS POINT</span></div>
-      <div className="network-caption"><b>01</b> Connectivity · Devices · User support</div>
-    </div>
-  );
-  if (type === "social") return (
-    <div className="visual visual-social" aria-label="Illustrative social media content layout">
-      <div className="social-phone"><div className="social-head"><b>V</b><span>verdant_world</span><i>•••</i></div><div className="social-art"><small>YOUR NEXT CHAPTER</small><b>FIND A PLACE<br/>TO CALL HOME.</b><span>PROPERTY · LIFESTYLE · INVESTMENT</span></div><div className="social-actions">♡　◯　↗ <span>▱</span></div><div className="social-lines"><i/><i/><i/></div></div>
-      <div className="social-note"><span>CONTENT</span><b>Plan</b><b>Create</b><b>Publish</b><small>Illustrative content layout</small></div>
-    </div>
-  );
-  return (
-    <div className="visual visual-web" aria-label="Illustrative responsive business website preview">
-      <div className="browser-bar"><i/><i/><i/><span>business-website.com</span></div>
-      <div className="web-preview"><div className="web-nav"><b>BRAND<span>.</span></b><small>HOME　 ABOUT　 SERVICES　 CONTACT</small></div><div className="web-hero"><small>BUILT FOR BUSINESS</small><b>A clearer digital<br/>first impression.</b><span>Responsive layouts · Useful content · Clear calls to action</span><i>EXPLORE ↗</i></div><div className="web-blocks"><i/><i/><i/></div></div>
-    </div>
-  );
+  const artwork = projectArtwork[type];
+  return <img className="project-artwork" src={artwork.src} alt={artwork.alt} loading="lazy" />;
 }
 
 export default function Home() {
@@ -154,18 +136,18 @@ export default function Home() {
 
       <section className="section-wrap content-section about-section" id="about">
         <div className="section-heading"><p className="kicker">01 / ABOUT ME</p><h2>Practical IT support.<br/><em>Thoughtful digital work.</em></h2></div>
-        <div className="about-copy"><p>My experience spans troubleshooting workplace technology, maintaining network environments, improving inventory reporting and building web experiences for businesses.</p><p>I enjoy making complicated things easier to use: helping a colleague get back to work, making stock information clearer, or turning a business brief into a responsive website.</p><div className="about-foot"><span>CURIOUS BY NATURE</span><span>FOCUSED ON GETTING THINGS WORKING</span></div></div>
+        <div className="about-copy"><p>I bring together hands-on IT support, website administration and digital operations. My work has included resolving everyday technology issues, supporting workplace connectivity, maintaining stock reports and creating digital content and business websites.</p><p>I value clear communication and dependable execution. Whether I’m helping a colleague solve a technical issue, checking inventory movements or updating a business website, I focus on making the task easier to understand and complete.</p><div className="about-foot"><span>CURIOUS BY NATURE</span><span>FOCUSED ON GETTING THINGS WORKING</span></div></div>
       </section>
 
       <section className="expertise-section" id="expertise"><div className="section-wrap content-section"><div className="section-heading"><p className="kicker">02 / AREAS OF EXPERTISE</p><h2>What I bring<br/>to a team.</h2></div><div className="expertise-grid">{expertise.map((item) => <article className="expertise-card" key={item.title}><span className="card-number">{item.icon}</span><h3>{item.title}</h3><p>{item.text}</p><div>{item.tools}</div></article>)}</div></div></section>
 
-      <section className="section-wrap content-section experience-section" id="experience"><div className="section-heading"><p className="kicker">03 / EXPERIENCE</p><h2>Where I’ve<br/><em>contributed.</em></h2><p className="heading-note">A mix of hands-on IT support, warehouse reporting, website administration and digital communication.</p></div><div className="timeline">{experience.map((item, index) => <article className="timeline-item" key={item.company}><div className="timeline-date"><span>0{index + 1}</span>{item.date}</div><div className="timeline-content"><h3>{item.role}</h3><p className="company-name">{item.company}</p><ul>{item.points.map((point) => <li key={point}>{point}</li>)}</ul></div></article>)}</div></section>
+      <section className="section-wrap content-section experience-section" id="experience"><div className="section-heading"><p className="kicker">03 / EXPERIENCE</p><h2>Where I’ve<br/><em>contributed.</em></h2><p className="heading-note">Experience across user support, workplace technology, stock reporting, website delivery and social media content.</p></div><div className="timeline">{experience.map((item, index) => <article className="timeline-item" key={item.company}><div className="timeline-date"><span>0{index + 1}</span>{item.date}</div><div className="timeline-content"><h3>{item.role}</h3><p className="company-name">{item.company}</p><ul>{item.points.map((point) => <li key={point}>{point}</li>)}</ul></div></article>)}</div></section>
 
-      <section className="projects-section" id="projects"><div className="section-wrap content-section"><div className="projects-heading"><div><p className="kicker">04 / SELECTED WORK</p><h2>Projects &amp; practical<br/><em>work.</em></h2></div><p>Examples of the problems I’ve worked on across operations, IT support and digital delivery.</p></div><div className="filter-row" aria-label="Filter projects">{filters.map((item) => <button type="button" className={filter === item ? "filter active" : "filter"} onClick={() => setFilter(item)} key={item}>{item}</button>)}</div><div className="project-grid">{visible.map((project) => <article className="project-card" key={project.title}><div className="project-visual-wrap"><ProjectVisual type={project.visual}/><span className="project-number">{project.number} / 04</span></div><div className="project-info"><div className="project-category">{project.category}</div><h3>{project.title}</h3><p>{project.desc}</p><div className="tag-list">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div></article>)}</div><p className="project-disclaimer">Visuals are illustrative representations of the work described, not screenshots of client systems. Detailed case studies and original project images can be added as materials are approved.</p></div></section>
+      <section className="projects-section" id="projects"><div className="section-wrap content-section"><div className="projects-heading"><div><p className="kicker">04 / SELECTED WORK</p><h2>Projects &amp; practical<br/><em>work.</em></h2></div><p>Selected examples of practical work across warehouse reporting, workplace IT support, real-estate content and business website delivery.</p></div><div className="filter-row" aria-label="Filter projects">{filters.map((item) => <button type="button" className={filter === item ? "filter active" : "filter"} onClick={() => setFilter(item)} key={item}>{item}</button>)}</div><div className="project-grid">{visible.map((project) => <article className="project-card" key={project.title}><div className="project-visual-wrap"><ProjectVisual type={project.visual}/><span className="project-number">{project.number} / 04</span></div><div className="project-info"><div className="project-category">{project.category}</div><h3>{project.title}</h3><p>{project.desc}</p><div className="tag-list">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div></article>)}</div><p className="project-disclaimer">Project artwork is custom-made illustration to explain the type of work involved; it is not a screenshot of a live client system. I can replace it with original, approved screenshots and detailed case studies as those materials are supplied.</p></div></section>
 
       <section className="section-wrap content-section education-section"><div><p className="kicker">05 / EDUCATION &amp; CERTIFICATION</p><h2>Learning is part<br/>of the work.</h2></div><div className="education-list"><article><span>EDUCATION</span><h3>HND / OND — Computer / Electrical Engineering</h3></article><article><span>CERTIFICATION</span><h3>Cisco IT Essentials</h3></article></div></section>
 
-      <section className="contact-section" id="contact"><div className="section-wrap contact-inner"><p className="kicker">LET’S CONNECT</p><h2>Have a role or project<br/>in mind? <em>Let’s talk.</em></h2><p>I’m open to IT support, systems administration, website management and digital operations opportunities.</p><a className="contact-email" href="mailto:esantunechi97@gmail.com">esantunechi97@gmail.com <span>↗</span></a><div className="contact-bottom"><span>ESAN TOLULOPE STEPHEN · NIGERIA</span><div><a href="https://github.com/BigZaddy0" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://esantolulope.vercel.app/" target="_blank" rel="noreferrer">Previous portfolio ↗</a></div></div></div></section>
+      <section className="contact-section" id="contact"><div className="section-wrap contact-inner"><p className="kicker">LET’S CONNECT</p><h2>Have a role or project<br/>in mind? <em>Let’s talk.</em></h2><p>I’m interested in opportunities where I can contribute to IT support, systems and website administration, digital operations and practical technical problem-solving.</p><a className="contact-email" href="mailto:esantunechi97@gmail.com">esantunechi97@gmail.com <span>↗</span></a><div className="contact-bottom"><span>ESAN TOLULOPE STEPHEN · NIGERIA</span><div><a href="https://github.com/BigZaddy0" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://esantolulope.vercel.app/" target="_blank" rel="noreferrer">Previous portfolio ↗</a></div></div></div></section>
       <footer className="site-footer"><span>© {new Date().getFullYear()} Esan Tolulope Stephen</span><span>BUILT WITH CARE · NEXT.JS</span><a href="#home">BACK TO TOP ↑</a></footer>
     </main>
   );
