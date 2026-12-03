@@ -143,7 +143,7 @@ export default function Home() {
     <main>
       <div className="announcement"><span><i/> OPEN TO IT & DIGITAL OPPORTUNITIES</span><span>NIGERIA <b>·</b> AVAILABLE FOR WORK</span></div>
       <header className="site-header">
-        <a className="wordmark" href="#home" aria-label="Esan Tolulope Stephen home">ET<span>.</span></a>
+        <a className="wordmark" href="#home" aria-label="Esan Tolulope Stephen home">ESAN<span>.</span></a>
         <nav aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#resume">Résumé</a><a className="nav-contact" href="#contact">Let’s talk <span>↗</span></a></nav>
       </header>
 
@@ -158,7 +158,7 @@ export default function Home() {
         <div className="portrait-column">
           <div className="portrait-frame">
             <div className="portrait-placeholder"><span>ET<span>.</span></span><small>PROFILE PHOTO</small></div>
-            <img className="profile-photo" src="https://drive.google.com/uc?export=view&id=1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <img className="profile-photo" src="/https://drive.google.com/uc?export=view&id=1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
             <div className="portrait-label"><b>Esan Tolulope Stephen</b><span>IT SUPPORT &amp; DIGITAL TECHNOLOGY</span></div>
           </div>
           <div className="portrait-note"><span>01 / 04</span><span>TECHNOLOGY WITH PURPOSE</span></div>
