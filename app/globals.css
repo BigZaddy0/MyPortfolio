@@ -31,3 +31,5 @@
 .button-primary:hover{background:#c9eca0}
 .filter.active,.filter:hover{background:#b8e18a;border-color:#b8e18a;color:#152018}
 .contact-section{background:radial-gradient(circle at 82% 12%,#233d2a,#14251b 48%,#101a14);border-top:1px solid #304a35}
+
+.project-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:#b8e18a;font:600 10px var(--mono);letter-spacing:.04em;border-bottom:1px solid #506b4c;padding-bottom:5px}.project-link:hover{color:#d3f1ae;border-color:#b8e18a}
