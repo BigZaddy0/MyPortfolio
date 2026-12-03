@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 const filters = ["All", "IT & Infrastructure", "Web & Digital", "Operations"] as const;
@@ -158,7 +159,7 @@ export default function Home() {
         <div className="portrait-column">
           <div className="portrait-frame">
             <div className="portrait-placeholder"><span>ET<span>.</span></span><small>PROFILE PHOTO</small></div>
-            <img className="profile-photo" src="/profilepics.png" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <Image className="profile-photo" src="/profilepics.png" alt="Portrait of Esan Tolulope Stephen" fill priority sizes="(max-width: 620px) 85vw, (max-width: 850px) 40vw, 420px" quality={75} onError={(event) => { event.currentTarget.style.display = "none"; }} />
             <div className="portrait-label"><b>Esan Tolulope Stephen</b><span>IT SUPPORT &amp; DIGITAL TECHNOLOGY</span></div>
           </div>
           <div className="portrait-note"><span>01 / 04</span><span>TECHNOLOGY WITH PURPOSE</span></div>
