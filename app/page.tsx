@@ -36,6 +36,38 @@ const projects = [
     desc: "Website development and administration for business clients, including responsive page layouts, content updates, basic front-end implementation and ongoing site maintenance.",
     tags: ["WordPress", "Responsive design", "Website administration"],
     visual: "web",
+    link: "https://www.verdantworld.com.ng/",
+    linkLabel: "View live website",
+  },
+  {
+    category: "Web & Digital",
+    number: "05",
+    title: "MERN Authentication Application",
+    desc: "A full-stack authentication project demonstrating a React, Node.js, Express and MongoDB workflow for account access and protected application entry.",
+    tags: ["MongoDB", "Express", "React", "Node.js"],
+    visual: "web",
+    link: "https://auth-project-4lq3.onrender.com/login",
+    linkLabel: "View application",
+  },
+  {
+    category: "Web & Digital",
+    number: "06",
+    title: "Nation Chicks Website",
+    desc: "A business website project created to establish a clear online presence and present the organisation's information through a dedicated website.",
+    tags: ["Website development", "Responsive design"],
+    visual: "web",
+    link: "https://nationalchicks-4tg316xio-tolulope-stephen-s-projects.vercel.app/",
+    linkLabel: "View website",
+  },
+  {
+    category: "Web & Digital",
+    number: "07",
+    title: "Branding & Promotional Graphics",
+    desc: "Promotional designs from the Zven Service portfolio, including social media flyers, seasonal campaigns, event artwork and branded visual communication.",
+    tags: ["Graphic design", "Campaign creatives", "Photoshop"],
+    visual: "social",
+    link: "https://github.com/BigZaddy0/ZvenDigital",
+    linkLabel: "Explore source portfolio",
   },
 ];
 
@@ -65,9 +97,10 @@ const experience = [
     role: "Social Media Manager",
     company: "Verdant World Global Limited",
     points: [
-      "Managed the company's social media pages, planned content and supported ongoing audience engagement.",
-      "Produced property-focused graphics, promotional flyers and short-form video content.",
-      "Supported digital campaigns and monitored platform activity to inform content planning.",
+      "Managed the company's Facebook and Instagram presence, maintaining brand pages and supporting consistent communication with its audience.",
+      "Created property-focused promotional graphics and social media creatives to communicate real-estate offerings and brand messages.",
+      "Supported content planning and digital promotion for a real-estate business, helping maintain an active and coherent online presence.",
+      "Contributed to the company's website and wider digital presence through content and visual communication.",
     ],
   },
   {
@@ -75,9 +108,10 @@ const experience = [
     role: "Website Developer / Administrator",
     company: "Zven Service",
     points: [
-      "Built and maintained responsive websites for business clients.",
-      "Handled website updates and administration alongside page design and supporting graphics.",
-      "Worked through website delivery tasks from initial build and testing to deployment and ongoing maintenance.",
+      "Developed and maintained business websites, working across page structure, responsive layouts, content presentation and website updates.",
+      "Delivered digital creative work alongside website projects, including logos, flyers, promotional graphics and motion-ad concepts.",
+      "Worked on website implementation and administration, including testing pages and supporting deployment and ongoing updates.",
+      "Presented a broader digital-services offering through Zven Service, spanning website development, branding, SEO, social media and email-marketing solutions.",
     ],
   },
 ];
@@ -124,7 +158,7 @@ export default function Home() {
         <div className="portrait-column">
           <div className="portrait-frame">
             <div className="portrait-placeholder"><span>ET<span>.</span></span><small>PROFILE PHOTO</small></div>
-            <img className="profile-photo" src="/https://drive.google.com/file/d/1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx/view?usp=sharing" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <img className="profile-photo" src="https://drive.google.com/uc?export=view&id=1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
             <div className="portrait-label"><b>Esan Tolulope Stephen</b><span>IT SUPPORT &amp; DIGITAL TECHNOLOGY</span></div>
           </div>
           <div className="portrait-note"><span>01 / 04</span><span>TECHNOLOGY WITH PURPOSE</span></div>
@@ -143,7 +177,7 @@ export default function Home() {
 
       <section className="section-wrap content-section experience-section" id="experience"><div className="section-heading"><p className="kicker">03 / EXPERIENCE</p><h2>Where I’ve<br/><em>contributed.</em></h2><p className="heading-note">Experience across user support, workplace technology, stock reporting, website delivery and social media content.</p></div><div className="timeline">{experience.map((item, index) => <article className="timeline-item" key={item.company}><div className="timeline-date"><span>0{index + 1}</span>{item.date}</div><div className="timeline-content"><h3>{item.role}</h3><p className="company-name">{item.company}</p><ul>{item.points.map((point) => <li key={point}>{point}</li>)}</ul></div></article>)}</div></section>
 
-      <section className="projects-section" id="projects"><div className="section-wrap content-section"><div className="projects-heading"><div><p className="kicker">04 / SELECTED WORK</p><h2>Projects &amp; practical<br/><em>work.</em></h2></div><p>Selected examples of practical work across warehouse reporting, workplace IT support, real-estate content and business website delivery.</p></div><div className="filter-row" aria-label="Filter projects">{filters.map((item) => <button type="button" className={filter === item ? "filter active" : "filter"} onClick={() => setFilter(item)} key={item}>{item}</button>)}</div><div className="project-grid">{visible.map((project) => <article className="project-card" key={project.title}><div className="project-visual-wrap"><ProjectVisual type={project.visual}/><span className="project-number">{project.number} / 04</span></div><div className="project-info"><div className="project-category">{project.category}</div><h3>{project.title}</h3><p>{project.desc}</p><div className="tag-list">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div></article>)}</div><p className="project-disclaimer">Project artwork is custom-made illustration to explain the type of work involved; it is not a screenshot of a live client system. I can replace it with original, approved screenshots and detailed case studies as those materials are supplied.</p></div></section>
+      <section className="projects-section" id="projects"><div className="section-wrap content-section"><div className="projects-heading"><div><p className="kicker">04 / SELECTED WORK</p><h2>Projects &amp; practical<br/><em>work.</em></h2></div><p>A selection of work drawn from my previous portfolio and project history: business websites, a full-stack authentication build, real-estate digital content and brand graphics.</p></div><div className="filter-row" aria-label="Filter projects">{filters.map((item) => <button type="button" className={filter === item ? "filter active" : "filter"} onClick={() => setFilter(item)} key={item}>{item}</button>)}</div><div className="project-grid">{visible.map((project) => <article className="project-card" key={project.title}><div className="project-visual-wrap"><ProjectVisual type={project.visual}/><span className="project-number">{project.number} / 04</span></div><div className="project-info"><div className="project-category">{project.category}</div><h3>{project.title}</h3><p>{project.desc}</p><div className="tag-list">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>{"link" in project && project.link ? <a className="project-link" href={project.link} target="_blank" rel="noreferrer">{project.linkLabel ?? "View project"} ↗</a> : null}</div></article>)}</div><p className="project-disclaimer">Some project cards use illustrative artwork rather than original project screenshots. Links open the available live projects or source portfolio; where a project is no longer hosted, the repository provides the available reference.</p></div></section>
 
       <section className="section-wrap content-section education-section"><div><p className="kicker">05 / EDUCATION &amp; CERTIFICATION</p><h2>Learning is part<br/>of the work.</h2></div><div className="education-list"><article><span>EDUCATION</span><h3>HND / OND — Computer / Electrical Engineering</h3></article><article><span>CERTIFICATION</span><h3>Cisco IT Essentials</h3></article></div></section>
 
