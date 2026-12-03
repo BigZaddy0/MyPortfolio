@@ -158,7 +158,7 @@ export default function Home() {
         <div className="portrait-column">
           <div className="portrait-frame">
             <div className="portrait-placeholder"><span>ET<span>.</span></span><small>PROFILE PHOTO</small></div>
-            <img className="profile-photo" src="/https://drive.google.com/uc?export=view&id=1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <img className="profile-photo" src="/profilepics.png" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
             <div className="portrait-label"><b>Esan Tolulope Stephen</b><span>IT SUPPORT &amp; DIGITAL TECHNOLOGY</span></div>
           </div>
           <div className="portrait-note"><span>01 / 04</span><span>TECHNOLOGY WITH PURPOSE</span></div>
