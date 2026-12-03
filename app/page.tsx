@@ -115,7 +115,7 @@ export default function Home() {
 
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
-          <p className="kicker"><span/> IT SUPPORT <b>·</b> SYSTEMS <b>·</b> DIGITAL</p>
+          <p className="kicker"><span/> IT SUPPORT <b>·</b> SOFTWARE DEVELOPER <b>·</b> SOCIAL MEDIA MANAGER</p>
           <h1>Making technology<br/>work <em>better.</em></h1>
           <p className="hero-intro">I’m <strong>Esan Tolulope Stephen</strong>, an IT Support Specialist and Website &amp; System Administrator. I support users and workplace technology, maintain business websites and help teams keep everyday digital operations running smoothly.</p>
           <div className="hero-actions"><a className="button button-primary" href="#projects">Explore selected work <span>↗</span></a><a className="text-link" href="mailto:esantunechi97@gmail.com">Get in touch <span>↗</span></a></div>
@@ -124,7 +124,7 @@ export default function Home() {
         <div className="portrait-column">
           <div className="portrait-frame">
             <div className="portrait-placeholder"><span>ET<span>.</span></span><small>PROFILE PHOTO</small></div>
-            <img className="profile-photo" src="/profile.jpg" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <img className="profile-photo" src="/https://drive.google.com/file/d/1Awd2i2SG2te1FWXu5JDmsvI9nhKvs0Qx/view?usp=sharing" alt="Portrait of Esan Tolulope Stephen" onError={(event) => { event.currentTarget.style.display = "none"; }} />
             <div className="portrait-label"><b>Esan Tolulope Stephen</b><span>IT SUPPORT &amp; DIGITAL TECHNOLOGY</span></div>
           </div>
           <div className="portrait-note"><span>01 / 04</span><span>TECHNOLOGY WITH PURPOSE</span></div>
